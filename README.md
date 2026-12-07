@@ -12,7 +12,7 @@ Landing page para **Altura Cowork**, desarrollada como parte del simulacro de Ri
 
 ### 1. Esqueleto base y encabezado (`<header>`)
 - Configuración inicial del documento `index.html` con idioma en español (`es`) y carga de Tailwind CSS v4.
-- Barra de navegación con la marca **Altura cowork** y enlaces a las secciones: **Inicio**, **Nosotros**, **Espacios**, **Preguntas**, **Opiniones** y **Precios** (con diseño adaptable para pantallas medianas y grandes).
+- Barra de navegación responsiva con la marca **Altura cowork** y enlaces a todas las secciones (**Inicio**, **Nosotros**, **Espacios**, **Preguntas**, **Opiniones** y **Precios**), con desplazamiento horizontal sin barra visible en pantallas pequeñas (`overflow-x-auto`) y efecto `hover` al color acento (`#FFB347`).
 
 ### 2. Sección Inicio (`#Inicio`)
 - Encabezado principal: *"Espacios que impulsan tu forma de trabajar"*.
@@ -40,10 +40,11 @@ Landing page para **Altura Cowork**, desarrollada como parte del simulacro de Ri
 ### 6. Sección Opiniones (`#opiniones`)
 - Encabezado *"Lo que dice nuestra comunidad"*.
 - Carrusel horizontal continuo y automático hecho solo con CSS (`@keyframes carrusel`, sin JavaScript) que se pausa al pasar el cursor o seleccionar una tarjeta (`:hover` / `:focus-within`).
-- Tarjetas de testimonios con fondo `#1A2535` por defecto y cambio a `#FFB347` con texto oscuro (`#0F1720`) al pasar el cursor o seleccionarlas.
+- Testimonios de la comunidad (**Laura Mejía**, **Andrés Cardona** y **Sofía Rendón**) en tarjetas con fondo `#1A2535` por defecto y cambio a `#FFB347` con texto oscuro (`#0F1720`) al pasar el cursor o seleccionarlas.
 
-### 7. Pie de página (`<footer>`)
-- Estructura base del `<footer>` creada con fondo `#131D2A`, pendiente de contenido.
+### 7. Pie de página (`<footer>`) y `<aside>`
+- Bloque `<aside>` reservado antes del pie de página para contenido complementario.
+- Pie de página con fondo `#131D2A`, aviso de derechos de autor (*"© 2026 Altura Cowork. Todos los derechos reservados."*) y enlaces de navegación rápida (**Opiniones**, **Precios**, **Nosotros**, **Espacios** y **Volver arriba**) con efecto `hover` a blanco.
 
 ## Estructura del proyecto
 
@@ -63,7 +64,7 @@ Landing page para **Altura Cowork**, desarrollada como parte del simulacro de Ri
 
 ## Próximos pasos
 
-- [ ] Desarrollar la sección **Precios** y enlazarla en el menú de navegación.
-- [ ] Completar el contenido del `<footer>`.
-- [ ] Reemplazar los textos de ejemplo de los testimonios en `#opiniones` por testimonios definitivos.
-- [ ] Actualizar el título del documento (`<title>`) y uniformar las anclas de navegación (`#Inicio`/`#inicio`, `#Espacios`/`#espacios`).
+- [ ] Desarrollar la sección **Precios** (`#precios`).
+- [ ] Completar o definir el contenido del bloque `<aside>`.
+- [ ] Sincronizar los testimonios del segundo bloque del carrusel en `#opiniones` (todavía conserva textos/nombres de ejemplo en dos tarjetas).
+- [ ] Actualizar el título del documento (`<title>`) y uniformar mayúsculas/minúsculas en los `id` de secciones (`#Inicio`/`#inicio`, `#Espacios`/`#espacios`).
