@@ -6,6 +6,7 @@ Landing page para **Altura Cowork**, desarrollada como parte del simulacro de Ri
 
 - **HTML5**: estructura semántica de la página (`index.html`).
 - **Tailwind CSS v4** (vía CDN `@tailwindcss/browser@4`): estilos, diseño responsivo y paleta de colores oscuros (`#0F1720`, `#1A2535`, `#131D2A`, acento `#FFB347`).
+- **CSS3 (`@keyframes`)**: animación continua para el carrusel automático de testimonios sin JavaScript.
 
 ## Avance actual
 
@@ -31,7 +32,17 @@ Landing page para **Altura Cowork**, desarrollada como parte del simulacro de Ri
   - **Oficina privada**: espacio cerrado para equipos, con llave y mobiliario incluido.
   - **Salas de reunión**: reserva por horas con pantalla y videollamada listas.
 
-### 5. Pie de página (`<footer>`)
+### 5. Sección Preguntas (`#preguntas`)
+- Diseño en cuadrícula de dos columnas (`md:grid-cols-2`).
+- Columna de **Preguntas frecuentes** con respuestas sobre visitas de prueba, beneficios de la membresía y cambio de plan.
+- Columna de suscripción al boletín (*"¿Quieres conocer Altura"*) con campo de correo electrónico y botón **"Suscribirme"**.
+
+### 6. Sección Opiniones (`#opiniones`)
+- Encabezado *"Lo que dice nuestra comunidad"*.
+- Carrusel horizontal continuo y automático hecho solo con CSS (`@keyframes carrusel`, sin JavaScript) que se pausa al pasar el cursor o seleccionar una tarjeta (`:hover` / `:focus-within`).
+- Tarjetas de testimonios con fondo `#1A2535` por defecto y cambio a `#FFB347` con texto oscuro (`#0F1720`) al pasar el cursor o seleccionarlas.
+
+### 7. Pie de página (`<footer>`)
 - Estructura base del `<footer>` creada con fondo `#131D2A`, pendiente de contenido.
 
 ## Estructura del proyecto
@@ -52,8 +63,7 @@ Landing page para **Altura Cowork**, desarrollada como parte del simulacro de Ri
 
 ## Próximos pasos
 
-- [ ] Desarrollar la sección **Preguntas**.
-- [ ] Desarrollar la sección **Opiniones**.
-- [ ] Desarrollar la sección **Precios**.
+- [ ] Desarrollar la sección **Precios** y enlazarla en el menú de navegación.
 - [ ] Completar el contenido del `<footer>`.
-- [ ] Actualizar el título del documento (`<title>`) y enlazar/uniformar todas las anclas del menú de navegación (`#inicio`, `#nosotros`, `#espacios`, etc.).
+- [ ] Reemplazar los textos de ejemplo de los testimonios en `#opiniones` por testimonios definitivos.
+- [ ] Actualizar el título del documento (`<title>`) y uniformar las anclas de navegación (`#Inicio`/`#inicio`, `#Espacios`/`#espacios`).
