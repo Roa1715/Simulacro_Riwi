@@ -4,7 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        @keyframes carrusel {
+            from {
+                transform: translateX(0);
+            }
+            to {
+                transform: translateX(-50%);
+            }
+        }
+        .animate-carrusel {
+            animation: carrusel 20s linear infinite;
+        }
+        .animate-carrusel:hover,
+        .animate-carrusel:focus-within {
+            animation-play-state: paused;
+        }
+    </style>
 </head>
 <body class="bg-[#0F1720]">
     <header class="bg-[#1A2535]">
@@ -18,7 +35,7 @@
         <a href="#nosotros">Nosotros</a>
         <a href="#Espacios">Espacios</a>
         <a href="#preguntas">Preguntas</a>
-        <a href="">Opiniones</a>
+        <a href="#opiniones">Opiniones</a>
         <a href="">Precios</a>
     </nav>
     </header>
@@ -53,8 +70,78 @@
             </div>
         </section>
 
-        <section id="preguntas">
-            
+        <section id="preguntas" class="max-w-6xl mx-auto px-4 py-12 md:py-20 grid gap-10 md:grid-cols-2 items-center">
+            <div>
+                <p class="text-sm font-bold uppercase tracking-wide text-[#FFB347] bg-[]">Espacios</p>
+                <h1 class="mt-3 text-4xl md:text-5xl font-bold text-[#FFFFFF]">Preguntas frecuentes</h1>
+                <h3 class="mt-4 text-lg text-[#FFFFFF]">¿Puedo visitar antes de pagar?</h3>
+                <p class="text-[#94A3B8]">Sí. Reserva una visita gratis y trabaja un día completo con nosotros</p>
+                <h3 class="text-[#FFFFFF]">¿Qué incluye la membresía?</h3>
+                <p class="text-[#94A3B8]">Internet, café, impresión básica, lockers y acceso a eventos de la comunidad</p>
+                <h3 class="text-[#FFFFFF]">¿Puedo cambiar de plan?</h3>
+                <p class="text-[#94A3B8]">Claro. Puedes subir o bajar de plan cada mes sin penalidad</p>
+            </div>
+            <div class="flex flex-col gap-4 p-4">
+                <h1 class="mt-3 text-4xl md:text-2xl font-bold text-[#FFFFFF]">¿Quieres conocer Altura</h1>
+                <p class="text-[#94A3B8]">Suscríbete a nuestro boletín y recibe eventos, promociones y novedades de la comunidad</p>
+                <input type="email" name="" id=""class="border rounded-4xl border-[#94A3B8] placeholder-[#94A3B8] w-60 p-2 "placeholder="tucorreo@gmail.com"> <button type="button" class="bg-[#FFB347] font-bold rounded-3xl w-40 p-2">Suscribirme</button>
+            </div>
+        </section>
+
+        <section id="opiniones" class="py-12 md:py-16">
+            <div class="max-w-6xl mx-auto px-4">
+                <h2 class="mb-8 text-3xl font-bold text-center text-[#FFFFFF]">Lo que dice nuestra comunidad</h2>
+                <div class="overflow-hidden">
+                    <div class="animate-carrusel flex w-max">
+                        <div class="flex gap-6 pr-6">
+                            <figure tabindex="0" class="group shrink-0 w-80 md:w-96 cursor-pointer rounded-2xl bg-[#1A2535] p-6 text-[#FFFFFF] transition-colors hover:bg-[#FFB347] hover:text-[#0F1720] focus:bg-[#FFB347] focus:text-[#0F1720] focus:outline-none">
+                                <blockquote>“Texto del testimonio en una o dos frases.”</blockquote>
+                                <figcaption class="mt-4 flex items-center gap-3">
+                                    <img src="https://picsum.photos/seed/persona1/100/100" alt="Foto de María López" class="h-12 w-12 rounded-full object-cover">
+                                    <span class="text-sm font-semibold text-[#94A3B8] group-hover:text-[#0F1720] group-focus:text-[#0F1720]">María López</span>
+                                </figcaption>
+                            </figure>
+                            <figure tabindex="0" class="group shrink-0 w-80 md:w-96 cursor-pointer rounded-2xl bg-[#1A2535] p-6 text-[#FFFFFF] transition-colors hover:bg-[#FFB347] hover:text-[#0F1720] focus:bg-[#FFB347] focus:text-[#0F1720] focus:outline-none">
+                                <blockquote>“Otro testimonio corto.”</blockquote>
+                                <figcaption class="mt-4 flex items-center gap-3">
+                                    <img src="https://picsum.photos/seed/persona2/100/100" alt="Foto de Carlos Pérez" class="h-12 w-12 rounded-full object-cover">
+                                    <span class="text-sm font-semibold text-[#94A3B8] group-hover:text-[#0F1720] group-focus:text-[#0F1720]">Carlos Pérez</span>
+                                </figcaption>
+                            </figure>
+                            <figure tabindex="0" class="group shrink-0 w-80 md:w-96 cursor-pointer rounded-2xl bg-[#1A2535] p-6 text-[#FFFFFF] transition-colors hover:bg-[#FFB347] hover:text-[#0F1720] focus:bg-[#FFB347] focus:text-[#0F1720] focus:outline-none">
+                                <blockquote>“Texto del testimonio en una o dos frases.”</blockquote>
+                                <figcaption class="mt-4 flex items-center gap-3">
+                                    <img src="https://picsum.photos/seed/persona1/100/100" alt="Foto de María López" class="h-12 w-12 rounded-full object-cover">
+                                    <span class="text-sm font-semibold text-[#94A3B8] group-hover:text-[#0F1720] group-focus:text-[#0F1720]">María López</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+                        <div class="flex gap-6 pr-6" aria-hidden="true">
+                            <figure tabindex="0" class="group shrink-0 w-80 md:w-96 cursor-pointer rounded-2xl bg-[#1A2535] p-6 text-[#FFFFFF] transition-colors hover:bg-[#FFB347] hover:text-[#0F1720] focus:bg-[#FFB347] focus:text-[#0F1720] focus:outline-none">
+                                <blockquote>“Texto del testimonio en una o dos frases.”</blockquote>
+                                <figcaption class="mt-4 flex items-center gap-3">
+                                    <img src="https://picsum.photos/seed/persona1/100/100" alt="Foto de María López" class="h-12 w-12 rounded-full object-cover">
+                                    <span class="text-sm font-semibold text-[#94A3B8] group-hover:text-[#0F1720] group-focus:text-[#0F1720]">María López</span>
+                                </figcaption>
+                            </figure>
+                            <figure tabindex="0" class="group shrink-0 w-80 md:w-96 cursor-pointer rounded-2xl bg-[#1A2535] p-6 text-[#FFFFFF] transition-colors hover:bg-[#FFB347] hover:text-[#0F1720] focus:bg-[#FFB347] focus:text-[#0F1720] focus:outline-none">
+                                <blockquote>“Otro testimonio corto.”</blockquote>
+                                <figcaption class="mt-4 flex items-center gap-3">
+                                    <img src="https://picsum.photos/seed/persona2/100/100" alt="Foto de Carlos Pérez" class="h-12 w-12 rounded-full object-cover">
+                                    <span class="text-sm font-semibold text-[#94A3B8] group-hover:text-[#0F1720] group-focus:text-[#0F1720]">Carlos Pérez</span>
+                                </figcaption>
+                            </figure>
+                            <figure tabindex="0" class="group shrink-0 w-80 md:w-96 cursor-pointer rounded-2xl bg-[#1A2535] p-6 text-[#FFFFFF] transition-colors hover:bg-[#FFB347] hover:text-[#0F1720] focus:bg-[#FFB347] focus:text-[#0F1720] focus:outline-none">
+                                <blockquote>“Texto del testimonio en una o dos frases.”</blockquote>
+                                <figcaption class="mt-4 flex items-center gap-3">
+                                    <img src="https://picsum.photos/seed/persona1/100/100" alt="Foto de María López" class="h-12 w-12 rounded-full object-cover">
+                                    <span class="text-sm font-semibold text-[#94A3B8] group-hover:text-[#0F1720] group-focus:text-[#0F1720]">María López</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 
