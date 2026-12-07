@@ -16,14 +16,22 @@ Landing page para **Altura Cowork**, desarrollada como parte del simulacro de Ri
 ### 2. Sección Inicio (`#Inicio`)
 - Encabezado principal: *"Espacios que impulsan tu forma de trabajar"*.
 - Descripción de la propuesta de valor (escritorios, oficinas y salas listas para equipos).
-- Campo de entrada para correo electrónico y botón **"Reservar visita"**.
+- Campo de entrada para correo electrónico y botón **"Reservar visita"** con bordes redondeados y dimensiones definidas (`w-60`, `w-40`, `p-2`).
 
 ### 3. Sección Nosotros (`#nosotros`)
 - Diseño en cuadrícula de dos columnas (`md:grid-cols-2`) con texto e imagen.
 - Presentación de **Altura Cowork** y sus tres sedes en **El Poblado, Laureles y Envigado** (internet de fibra, café de origen y comunidad).
 - Botón de llamada a la acción **"Ver Espacios"** apuntando a `#espacios`.
 
-### 4. Pie de página (`<footer>`)
+### 4. Sección Espacios (`#Espacios`)
+- Diseño en cuadrícula de dos columnas (`md:grid-cols-2`).
+- Encabezado *"Planes para cada etapa de tu equipo"* y descripción dirigida a freelancers, startups y equipos remotos.
+- Tarjetas informativas (`#1A2535`) con los tipos de espacios disponibles:
+  - **Escritorio Flexible**: acceso a cualquier puesto libre.
+  - **Oficina privada**: espacio cerrado para equipos, con llave y mobiliario incluido.
+  - **Salas de reunión**: reserva por horas con pantalla y videollamada listas.
+
+### 5. Pie de página (`<footer>`)
 - Estructura base del `<footer>` creada con fondo `#131D2A`, pendiente de contenido.
 
 ## Estructura del proyecto
@@ -44,9 +52,8 @@ Landing page para **Altura Cowork**, desarrollada como parte del simulacro de Ri
 
 ## Próximos pasos
 
-- [ ] Desarrollar la sección **Espacios** (`#espacios`).
 - [ ] Desarrollar la sección **Preguntas**.
 - [ ] Desarrollar la sección **Opiniones**.
 - [ ] Desarrollar la sección **Precios**.
 - [ ] Completar el contenido del `<footer>`.
-- [ ] Actualizar el título del documento (`<title>`) y enlazar todas las anclas del menú de navegación.
+- [ ] Actualizar el título del documento (`<title>`) y enlazar/uniformar todas las anclas del menú de navegación (`#inicio`, `#nosotros`, `#espacios`, etc.).
